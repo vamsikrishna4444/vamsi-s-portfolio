@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vamsi Krishna Kadambala — Backend Developer &amp; Video Editor</title>
+<meta name="description" content="Vamsi Krishna Kadambala builds Python and FastAPI backends, real-time WhatsApp CRM systems and AI tools, and edits product films, motion graphics and Telugu explainers.">
+<meta name="theme-color" content="#0B0B10">
+<meta property="og:title" content="Vamsi Krishna Kadambala — I build systems &amp; cut stories">
+<meta property="og:description" content="Backend developer and video editor. FastAPI, WebSockets, SQL, AI tools, product films and motion.">
+<meta property="og:image" content="media/showreel.jpg">
+<link rel="icon" href="media/vk.svg">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body class="is-loading">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="grad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8FA2FF"/><stop offset=".5" stop-color="#C3A6FF"/><stop offset="1" stop-color="#FF9A6B"/></linearGradient></defs>
+<symbol id="logo" viewBox="0 0 80 44"><path fill="currentColor" d="M0 3h12l9 24L31 3h21l-3 15L64 3h14L58 22l12 19H56l-9-15-3 15H33l6-31-14 31H14Z"/><circle cx="75" cy="36.5" r="5.4" fill="url(#grad)"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.6a1.6 1.6 0 0 1 2.4-1.4l11.2 7a1.6 1.6 0 0 1 0 2.8l-11.2 7A1.6 1.6 0 0 1 7 18.6Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M6 2.5h8l5 5v14H6ZM14 2.5v5h5M9.5 12.5h6M9.5 16.5h6"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.25.8-.57v-2.18c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.36.96.12-.75.42-1.26.75-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.42.36.79 1.07.79 2.15v3.18c0 .32.21.68.8.57A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9h3v10H5Zm1.5-5a1.8 1.8 0 1 0 .001 3.6A1.8 1.8 0 0 0 6.5 4M10 9h3v1.4Q14 8.7 16 8.7q4 0 4 4.7V19h-3.2v-5.3q0-2.2-1.7-2.2-1.9 0-1.9 2.4V19H10Z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r=".5" fill="currentColor"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0q.9 10.2 12 12-11.1 1.8-12 12-.9-10.2-12-12Q11.1 10.2 12 0"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true">
+<div class="loader-inner"><span class="tc">00:00:00:00</span><span class="loader-name">Vamsi Krishna Kadambala</span><span class="loader-bar"><i></i></span></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<a class="totop" href="#home" aria-label="Back to top"><svg class="ring-p" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><circle class="bar" cx="24" cy="24" r="22" pathLength="100"/></svg><svg class="i"><use href="#up"/></svg></a>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="site-header">
+<div class="nav-shell">
+<a class="brand" href="#home" aria-label="Vamsi Krishna Kadambala, back to top"><svg><use href="#logo"/></svg></a>
+<nav id="nav" aria-label="Main">
+<span class="nav-pill" aria-hidden="true"></span><a href="#work">Work</a><a href="#editing">Editing</a><a href="#process">AI workflow</a><a href="#teaching">Teaching</a><a href="#about">About</a>
+</nav>
+<a class="btn btn-small btn-light magnetic" href="#contact">Let’s talk</a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div class="gridlines" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="status"><span class="pulse"></span>Open to backend &amp; editing roles</p>
+<p class="hello mono">Vamsi Krishna Kadambala <span>/</span> India</p>
+<h1 class="display" aria-label="I build systems and cut stories.">
+<span class="line" aria-hidden="true"><span>I build <b class="g-code">systems</b></span></span>
+<span class="line" aria-hidden="true"><span>&amp; <em class="g-film">cut stories.</em></span></span>
+</h1>
+<p class="lede">I’m a backend developer with two years of Python, FastAPI and real-time messaging work, and a video editor who makes product films, motion graphics and Telugu explainers.</p>
+<div class="hero-actions">
+<a class="btn btn-grad magnetic" href="#work">See my work <svg class="i"><use href="#arrow"/></svg></a>
+<button class="btn btn-ghost magnetic" data-film="showreel"><span class="play-dot"><svg class="i"><use href="#play"/></svg></span>Showreel <span class="mono dim">0:36</span></button>
+</div>
+</div>
+
+<div class="hero-art" aria-hidden="true">
+<div class="orb" data-depth="-10"></div>
+<svg class="orbit" viewBox="0 0 200 200" data-depth="8"><defs><path id="orbit-path" d="M11 102a91 91 0 1 1 182 0a91 91 0 1 1-182 0"/></defs><text><textPath href="#orbit-path" textLength="571" lengthAdjust="spacing">BACKEND DEVELOPER ✦ VIDEO EDITOR ✦ MOTION DESIGN ✦ BACKEND DEVELOPER ✦ VIDEO EDITOR ✦ MOTION DESIGN ✦ </textPath></text></svg>
+<div class="portrait" data-depth="5"><img class="p-mono" src="media/vamsi.webp" width="1000" height="1000" alt="" fetchpriority="high"><img class="p-color" src="media/vamsi.webp" width="1000" height="1000" alt="" decoding="async"><i class="grade-line"></i><span class="grade-tag mono">Grade · on</span></div>
+<div class="float terminal" data-depth="22">
+<div class="win"><i></i><i></i><i></i><span class="mono">api · live</span></div>
+<pre class="mono"><code class="term"></code></pre>
+</div>
+<div class="float tl-card" data-depth="-18">
+<div class="win"><span class="mono tl-tc">00:00:12:08</span><span class="mono rec">● REC</span></div>
+<div class="tracks">
+<div class="track"><span class="mono">V2</span><i style="--l:8%;--w:22%" class="c-lilac"></i><i style="--l:52%;--w:30%" class="c-lilac"></i></div>
+<div class="track"><span class="mono">V1</span><i style="--l:0%;--w:38%" class="c-code"></i><i style="--l:40%;--w:26%" class="c-code"></i><i style="--l:68%;--w:30%" class="c-code"></i></div>
+<div class="track wave"><span class="mono">A1</span><i style="--l:0%;--w:98%" class="c-film"></i></div>
+<span class="ph-rail"><span class="ph-move"><b class="playhead"></b></span></span>
+</div>
+</div>
+<span class="spark s1" data-depth="30"><svg><use href="#spark"/></svg></span>
+<span class="spark s2" data-depth="-24"><svg><use href="#spark"/></svg></span>
+</div>
+</div>
+<div class="wrap hero-foot">
+<a class="scroll-cue" href="#work"><span class="mouse"></span><span class="mono">Scroll</span></a>
+<div class="socials">
+<a href="https://github.com/vamsikrishna4444" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg><span>GitHub</span></a>
+<a href="https://linkedin.com/in/vamsi-krishna-kadambala-89196b233" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg><span>LinkedIn</span></a>
+<a href="https://www.instagram.com/wealthtrader8/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram</span></a>
+</div>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-label="Skills">
+<div class="marquee-track">
+<ul><li>FastAPI</li><li class="f">Product films</li><li>WebSockets</li><li class="f">Motion graphics</li><li>SQL Server</li><li class="f">Telugu explainers</li><li>WhatsApp Cloud API</li><li class="f">Sound design</li><li>React</li><li class="f">Prompt design</li><li>AWS</li><li class="f">Remotion</li></ul>
+</div>
+</div>
+
+<!-- STATS -->
+<section class="wrap stats" aria-label="At a glance">
+<div class="stat rv"><b><span data-count="2">2</span>+</b><span>years building Python backends</span></div>
+<div class="stat rv"><b><span data-count="40">40</span></b><span>clinic centres on the invoice system I built</span></div>
+<div class="stat rv"><b><span data-count="61">61</span></b><span>lessons written for a trading course</span></div>
+<div class="stat rv"><b><span data-count="20">20</span>+</b><span>films, reels and explainers edited</span></div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="section wrap">
+<div class="head">
+<p class="eyebrow"><span class="mono">01</span>Engineering</p>
+<h2 class="split">Selected <em>work.</em></h2>
+<p class="head-note rv">Messaging platforms, AI assistants and data tools. Open a project to see the problem, what I built and how the data moves.</p>
+</div>
+
+<div class="bento">
+<button class="card big rv" data-project="crm">
+<span class="cover cover-crm" aria-hidden="true">
+<span class="ui">
+<span class="ui-top"><b>VoxiFlow</b><span class="mono">Inbox · 3 live</span></span>
+<span class="ui-body">
+<span class="threads"><i class="on"></i><i></i><i></i><i></i></span>
+<span class="msgs">
+<span class="m in">Can I book a slot for Friday?</span>
+<span class="m out">Sure — morning or evening?</span>
+<span class="m in">Morning, 10 am please</span>
+<span class="m out bot">Booked ✓ Friday · 10:00</span>
+</span>
+</span>
+</span>
+<span class="toast mono"><svg class="i"><use href="#check"/></svg>Lead synced → Salesforce</span>
+</span>
+<span class="card-foot"><span><span class="kicker mono">Real-time messaging</span><span class="card-title">WhatsApp CRM</span><span class="card-sub">Webhooks, live inboxes, chatbots and CRM sync across organisations</span></span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></span>
+</button>
+
+<button class="card rv" data-project="stockai">
+<span class="cover cover-ai" aria-hidden="true">
+<span class="ui">
+<span class="routes mono"><i>csv</i><i class="on">stock</i><i>news</i><i>vision</i></span>
+<span class="q">What’s RELIANCE trading at?</span>
+<span class="a"><span class="mono quote">RELIANCE <b>▲ 1.2%</b></span><svg class="spark-line" viewBox="0 0 120 34" preserveAspectRatio="none"><defs><linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#8FA2FF"/><stop offset="1" stop-color="#FF9A6B"/></linearGradient></defs><path d="M0 28 L12 24 22 26 34 18 46 20 58 12 70 15 82 8 94 11 106 4 120 6"/></svg><span class="sum"><i></i><i></i><i></i></span><span class="typing"><i></i><i></i><i></i></span></span>
+</span>
+</span>
+<span class="card-foot"><span><span class="kicker mono">AI · multi-agent</span><span class="card-title">Stock AI Assistant</span><span class="card-sub">One chat box for live quotes, CSV questions, news and chart screenshots</span></span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></span>
+</button>
+
+<button class="card rv" data-project="invoice">
+<span class="cover cover-inv" aria-hidden="true">
+<span class="ui">
+<span class="row-h mono"><span>Invoice</span><span>Centre</span><span>GST</span></span>
+<span class="row"><span>INV-2041</span><span>Jubilee Hills</span><i>18%</i></span>
+<span class="row"><span>INV-2042</span><span>Banjara</span><i>5%</i></span>
+<span class="row"><span>INV-2043</span><span>Kondapur</span><i>18%</i></span>
+<span class="pdf mono">Export 3 PDFs · ZIP</span>
+</span>
+</span>
+<span class="card-foot"><span><span class="kicker mono">Data · PDFs</span><span class="card-title">Oliva Invoices</span><span class="card-sub">Invoice search and exports for clinic teams</span></span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></span>
+</button>
+
+<button class="card rv" data-project="campaign">
+<span class="cover cover-funnel" aria-hidden="true">
+<span class="ui">
+<span class="bar" style="--v:100%"><span class="mono">Sent</span></span>
+<span class="bar" style="--v:92%"><span class="mono">Delivered</span></span>
+<span class="bar" style="--v:58%"><span class="mono">Opened</span></span>
+<span class="bar" style="--v:24%"><span class="mono">Clicked</span></span>
+<span class="ab mono"><i>A</i> vs <i>B</i> subject test</span>
+</span>
+</span>
+<span class="card-foot"><span><span class="kicker mono">Email · analytics</span><span class="card-title">CampaignOS</span><span class="card-sub">Scheduling, A/B tests and delivery tracking</span></span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></span>
+</button>
+
+<button class="card rv" data-project="trades">
+<span class="cover cover-cal" aria-hidden="true">
+<span class="ui"><span class="mono cal-h">Trade journal · weekly review</span><span class="heat"></span></span>
+</span>
+<span class="card-foot"><span><span class="kicker mono">Journal · reports</span><span class="card-title">Wealth Trader</span><span class="card-sub">Trades, notes and screenshots with weekly reports</span></span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></span>
+</button>
+</div>
+
+<div class="more">
+<button class="line-item rv" data-project="cdr"><span class="mono">06</span><b>CDR Processor</b><span class="muted">One schema for call records from different operators</span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></button>
+<button class="line-item rv" data-project="civic"><span class="mono">07</span><b>CivicHealth</b><span class="muted">Public health spending data with quality checks</span><span class="go"><svg class="i"><use href="#arrow"/></svg></span></button>
+</div>
+</section>
+
+<!-- EDITING -->
+<section id="editing" class="section editing">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow"><span class="mono">02</span>Video &amp; motion</p>
+<h2 class="split">In the <em>edit.</em></h2>
+<p class="head-note rv">Product films for voice AI, brand stories, animated news and vertical reels. Hover over a film to preview it, or open it to watch with sound.</p>
+</div>
+<button class="reel rv" data-film="showreel" aria-label="Play editing showreel, 36 seconds">
+<img src="media/showreel.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+<span class="reel-shade"></span>
+<span class="reel-play"><svg class="i"><use href="#play"/></svg></span>
+<span class="reel-meta"><span class="mono">Showreel · 2026</span><b>Edit, motion &amp; sound</b></span>
+<span class="reel-tc mono">00:36</span>
+</button>
+</div>
+<div class="strip" id="strip">
+<div class="strip-sticky">
+<div class="wrap strip-head"><p class="mono">Selected films <span class="dim">— scroll to move through</span></p><span class="strip-bar" aria-hidden="true"><i></i></span><p class="mono strip-count" aria-hidden="true"><b>01</b> / 06</p></div>
+<div class="clips" id="clips"></div>
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="section process">
+<div class="wrap process-grid">
+<div>
+<p class="eyebrow"><span class="mono">03</span>AI workflow</p>
+<h2 class="split">Prompts are <em>specs.</em></h2>
+<p class="body rv">I use Claude and ChatGPT the way I use an API: clear inputs, firm constraints and an output format I can check. The model drafts. I verify every number and name, then finish the work by hand.</p>
+<ol class="steps">
+<li class="rv"><span class="mono">01</span><div><b>Brief</b><p>Pin down the audience, the goal and the length before writing a word.</p></div></li>
+<li class="rv"><span class="mono">02</span><div><b>Prompt</b><p>Give the model a role, the source material, constraints and an exact output format.</p></div></li>
+<li class="rv"><span class="mono">03</span><div><b>Verify</b><p>Check facts, figures and names against the source. Rewrite anything vague.</p></div></li>
+<li class="rv"><span class="mono">04</span><div><b>Craft</b><p>Time the cuts, captions and sound to the voice track. That part stays human.</p></div></li>
+</ol>
+</div>
+<div class="prompt rv" aria-label="Example of a structured prompt for a 60-second reel">
+<div class="win"><i></i><i></i><i></i><span class="mono">prompt.md</span></div>
+<div class="prompt-body mono" id="prompt"></div>
+<div class="prompt-out">
+<span><svg class="i"><use href="#check"/></svg>Script · 140 words</span>
+<span><svg class="i"><use href="#check"/></svg>Shot list · 9 shots</span>
+<span><svg class="i"><use href="#check"/></svg>Captions · Telugu + English</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TEACHING -->
+<section id="teaching" class="section teaching">
+<div class="wrap teach-grid">
+<div class="teach-copy">
+<p class="eyebrow"><span class="mono">04</span>Teaching</p>
+<h2 class="split">A 61-lesson <em>trading course.</em></h2>
+<p class="body rv">For Wealth Trader I wrote and designed a stock market program that runs from single candlesticks to option Greeks, risk, psychology and backtesting. Every lesson is a print-ready handout with worked numbers, charts and a quiz.</p>
+<ul class="modules rv"><li>Candlesticks</li><li>Indicators</li><li>Risk &amp; sizing</li><li>Futures &amp; options</li><li>Psychology</li><li>Backtesting</li></ul>
+</div>
+<div class="deck rv" aria-label="Lesson handout covers">
+<img src="media/lesson-1.jpg" alt="Day 1 handout cover: Single Candlestick Patterns" loading="lazy" decoding="async" width="640" height="905">
+<img src="media/lesson-9.jpg" alt="Day 9 handout cover: Risk Management" loading="lazy" decoding="async" width="640" height="905">
+<img src="media/lesson-37.jpg" alt="Day 37 handout cover: Options Payoff Diagrams" loading="lazy" decoding="async" width="640" height="905">
+<img src="media/lesson-39.jpg" alt="Day 39 handout cover: Option Greeks, Delta and Gamma" loading="lazy" decoding="async" width="640" height="905">
+</div>
+</div>
+<div class="lessons" aria-label="All 61 lessons">
+<div class="lesson-row" data-dir="1"></div>
+<div class="lesson-row" data-dir="-1"></div>
+</div>
+<div class="wrap pages">
+<figure class="rv"><img src="media/page-37.jpg" alt="Inside the Day 37 handout: long call and long put payoff diagrams with breakeven tables" loading="lazy" decoding="async" width="1000" height="1414"><figcaption class="mono">Day 37 · Payoff diagrams, computed</figcaption></figure>
+<figure class="rv"><img src="media/page-37b.jpg" alt="Inside the Day 37 handout: expiry payoff compared with today’s P&amp;L curves" loading="lazy" decoding="async" width="1000" height="1414"><figcaption class="mono">Day 37 · Expiry vs today’s P&amp;L</figcaption></figure>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section wrap about">
+<div class="head">
+<p class="eyebrow"><span class="mono">05</span>About</p>
+<h2 class="split">Behind the <em>work.</em></h2>
+</div>
+<div class="about-grid">
+<div class="bio">
+<p class="big rv">I like problems that start messy and end with something people can use the next morning.</p>
+<p class="rv">At Oliva Clinics, teams across many centres needed to find, generate and send invoices. I built the APIs and dashboard that brought that work together, and I look after the SQL Server jobs behind it.</p>
+<p class="rv">At VoxiFlow, I work on WhatsApp automation and help operations and marketing teams track down delivery issues. When a campaign stalls, I follow the message from the scheduler to the delivery webhook.</p>
+<p class="rv">I also edit Wealth Trader’s Telugu videos. For a lesson on risk and reward, I paired the speaker with a moving scale so viewers could follow the example on screen.</p>
+<div class="bio-actions rv">
+<a class="btn btn-light magnetic" href="Vamsi_Krishna_Kadambala_Resume.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#doc"/></svg>View résumé</a>
+<a class="btn btn-ghost magnetic" href="https://linkedin.com/in/vamsi-krishna-kadambala-89196b233" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
+</div>
+</div>
+<div class="side">
+<ol class="timeline">
+<li class="rv"><span class="mono when">Now</span><b>VoxiFlow</b><span>WhatsApp CRM &amp; automation</span></li>
+<li class="rv"><span class="mono when">Jun 2025 — now</span><b>Oliva Clinics</b><span>Full Stack Developer · Full-time · Hyderabad</span></li>
+<li class="rv"><span class="mono when">2021 — 2025</span><b>KL University</b><span>B.Tech, Computer Science · 9.05/10 CGPA</span></li>
+</ol>
+<div class="toolkit rv">
+<div><h3 class="mono">Backend</h3><p>Python, FastAPI, REST, WebSockets, SQLAlchemy, JWT, webhooks</p></div>
+<div><h3 class="mono">Data &amp; cloud</h3><p>SQL Server, MySQL, PostgreSQL, AWS EC2 &amp; S3, Nginx, Git</p></div>
+<div><h3 class="mono">Frontend</h3><p>React, TypeScript, Tailwind CSS</p></div>
+<div><h3 class="mono">Edit &amp; AI</h3><p>Motion graphics, captions, sound, Remotion, Claude, ChatGPT</p></div>
+</div>
+<ul class="certs rv" aria-label="Certifications">
+<li>AWS Cloud Practitioner</li><li>Red Hat Application Developer</li><li>Automation Anywhere Essentials</li><li>OCI Architect Associate</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="contact" class="contact">
+<div class="aurora soft" aria-hidden="true"><i class="a1"></i><i class="a3"></i></div>
+<div class="wrap">
+<p class="eyebrow"><span class="mono">06</span>Contact</p>
+<h2 class="mega split">Let’s build something <em>worth watching.</em></h2>
+<p class="body rv">Have a backend role, a product to ship or a video brief? Email is the quickest way to reach me.</p>
+<div class="mail rv">
+<a class="btn btn-grad btn-big magnetic" href="mailto:vamsikrishnakadambala6@gmail.com"><svg class="i"><use href="#mail"/></svg>vamsikrishnakadambala6@gmail.com</a>
+<button class="btn btn-ghost btn-icon magnetic" id="copy" aria-label="Copy email address"><svg class="i"><use href="#copy"/></svg></button>
+<span class="copied mono" role="status"></span>
+</div>
+<div class="wordmark" aria-hidden="true"><span>Vamsi Krishna</span></div>
+<div class="foot">
+<span class="mono">© 2026 Vamsi Krishna Kadambala</span>
+<span class="mono clock" aria-label="Local time in India">India · <time id="clock">--:--</time> IST</span>
+<div class="socials">
+<a href="https://github.com/vamsikrishna4444" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg><span>GitHub</span></a>
+<a href="https://linkedin.com/in/vamsi-krishna-kadambala-89196b233" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg><span>LinkedIn</span></a>
+<a href="https://www.instagram.com/wealthtrader8/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram</span></a>
+</div>
+<a class="mono top" href="#home">Back to top ↑</a>
+</div>
+</div>
+</footer>
+
+<dialog class="modal" aria-labelledby="modal-title">
+<div class="modal-shell">
+<button class="close" aria-label="Close"><span></span><span></span></button>
+<div id="detail"></div>
+</div>
+</dialog>
+</body>
+</html>
